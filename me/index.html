@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felipe Vargas-Rojas — Semantic Web & Knowledge Graphs</title>
+<meta name="description" content="Personal academic site of Felipe Vargas-Rojas, Ph.D. Postdoctoral researcher in semantic web, knowledge graphs and geospatial data for forest adaptation.">
+<link rel="stylesheet" type="text/css" href="style.css">
+
+<link rel="stylesheet" type="text/css" href="map.css">
+
+<!-- map -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/altcha/dist/altcha.min.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Felipe Vargas Rojas",
+  "alternateName": "Felipe Vargas-Rojas",
+  "jobTitle": "Postdoctoral Researcher in Knowledge Graphs",
+  "url": "https://felipe-vargas-rojas.github.io/",
+  "image": "https://felipe-vargas-rojas.github.io/profile.jpg",
+  "email": "mailto:felipe.vargas-rojas@ird.fr",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "UMR ESPACE-DEV, IRD"
+  },
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Institut Agro Montpellier"},
+    {"@type": "CollegeOrUniversity", "name": "Université de Montpellier"},
+    {"@type": "CollegeOrUniversity", "name": "Universidad del Valle"}
+  ],
+  "knowsAbout": ["Semantic Web", "Knowledge Graphs", "Geospatial Data", "Explainable AI"],
+  "sameAs": [
+    "https://orcid.org/0000-0002-3530-7964",
+    "https://github.com/felipe-vargas-rojas",
+    "https://www.theses.fr/2023AGRO0053",
+    "https://www.semanticscholar.org/",
+    "https://scholar.google.com/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <img class="avatar" src="profile.png">
+    </div>
+    <div>
+      <h1>Felipe Vargas-Rojas, Ph.D.</h1>
+      <p class="role">Postdoctoral Researcher in Knowledge Graphs</p>
+      <p class="affil">UMR ESPACE-DEV, IRD — Montpellier, France</p>
+      <div class="tags">
+        <span class="tag">Semantic Web</span>
+        <span class="tag">Knowledge Graphs</span>
+        <span class="tag">Geospatial Data</span>
+        <span class="tag">Forests &amp; Digital Agriculture</span>
+        <span class="tag">Data Quality &amp; SHACL</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#software">Software</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="about">
+  <div class="wrap">
+    <h2><span class="num">01</span>About</h2>
+    <p class="lead">I am a computer scientist working at the intersection of semantic web technologies, knowledge representation and environmental data science. My research builds knowledge bases and ontology-driven services that make scientific data — from plant phenomics to global forests — machine-interpretable and actionable.</p>
+    <p>I hold a Ph.D. in plant ecophysiology and adaptation from Institut Agro / University of Montpellier (2023), where I developed methods for the semantic representation and computation of mathematical formulas over phenomic data. As a postdoctoral researcher at IRD, I design a knowledge base and AI-driven services supporting forest adaptation to climate change within the European <strong>Eco2Adapt</strong> project (Horizon Europe).</p>
+    <p>My broader goal is bridging symbolic and hybrid AI: combining ontologies, SPARQL reasoning and geospatial services with machine learning and retrieval-augmented generation to produce transparent, reproducible scientific answers.</p>
+  </div>
+</section>
+
+<!-- <section id="research">
+  <div class="wrap">
+    <h2><span class="num">02</span>Research Interests</h2>
+    <p class="lead">A coherent thread across my work: turning heterogeneous data into structured, queryable and explainable knowledge.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Knowledge Graphs &amp; Ontologies</h3>
+        <p>Ontology design, RDF modelling, SHACL validation and SPARQL querying for scientific data integration.</p>
+      </div>
+      <div class="card">
+        <h3>Semantic Representation of Formulas</h3>
+        <p>Encoding mathematical equations and physical quantities to enable automated computation over linked data.</p>
+      </div>
+      <div class="card">
+        <h3>Geospatial Knowledge Services</h3>
+        <p>GeoSPARQL and spatial reasoning for forest and environmental data curation and decision support.</p>
+      </div>
+      <div class="card">
+        <h3>Data Quality & SHACL</h3>
+        <p>Implemeting SHACL shapes to ensure data quality on ecological knowledge graph.</p>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<section id="experience">
+  <div class="wrap">
+    <h2><span class="num">02</span>Academic &amp; Professional Path</h2>
+    <p class="lead">A trajectory from big-data agronomy in Colombia to semantic AI in France.</p>
+    <div class="timeline">
+      <div class="item">
+        <div class="when">02/2024 — Present</div>
+        <h3>Postdoctoral Researcher (Computer Science)</h3>
+        <p class="where">IRD — UMR ESPACE-DEV, Montpellier, France</p>
+        <p>Design of a knowledge base and AI-based services for forest adaptation to climate change within the European Eco2Adapt project (Horizon Europe).</p>
+      </div>
+      <div class="item">
+        <div class="when">11/2023 — 12/2023</div>
+        <h3>Visiting Researcher</h3>
+        <p class="where">WU (Vienna University of Economics and Business)</p>
+        <p> Under the supervision of <a target="_blank" rel="noopener noreferrer" href="https://www.wu.ac.at/en/dpkm/team/polleres">Axel Polleres</a> </p>
+      </div>
+      <div class="item">
+        <div class="when">04/2020 — 12/2023</div>
+        <h3>Ph.D. in Plant Ecophysiology and Adaptation</h3>
+        <p class="where">Institut Agro / University of Montpellier — UMR LEPSE &amp; MISTEA</p>
+        <p>Thesis: <em>Semantic representation and computation of mathematical formulas for the exploitation of plant phenomic data</em>. Supervisors: Pierre Martre, Danai Symeonidou, Llorenç Cabrera-Bosquet.</p>
+      </div>
+      <div class="item">
+        <div class="when">04/2019 — 04/2020</div>
+        <h3>Research Engineer</h3>
+        <p class="where">INRAE, Montpellier, France</p>
+        <p>Built ontology-driven semantic components for the PHIS phenomics information system and an Excel-to-AgMIP JSON translator feeding crop simulation models.</p>
+      </div>
+      <div class="item">
+        <div class="when">09/2016 — 06/2020</div>
+        <h3>M.Sc. in Computer Science and Data Science</h3>
+        <p class="where">Universidad del Valle, Cali, Colombia</p>
+        <p>Thesis on crop-yield prediction in a Big Data environment. Awarded two excellence prizes (GPA 4.6/5.0).</p>
+      </div>
+      <div class="item">
+        <div class="when">03/2016 — 03/2019</div>
+        <h3>Data &amp; Visualization Analyst</h3>
+        <p class="where">International Center for Tropical Agriculture (CIAT), Cali, Colombia</p>
+        <p>Built tracking systems for biofortified seed distribution in Africa and interactive dashboards, including maps, for the Biofortification Priority Index.</p>
+      </div>
+      <div class="item">
+        <div class="when">08/2008 — 06/2014</div>
+        <h3>B.Eng. in Computer Engineering</h3>
+        <p class="where">Universidad del Valle, Cali, Colombia</p>
+        <p>Thesis on probabilistic analysis of football tournaments using constraint programming. Awarded three excellence prizes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2><span class="num">03</span>Selected Publications</h2>
+    <p class="lead">Journal articles, conference proceedings and workshops in semantic web and knowledge systems.</p>
+
+    <h3 style="margin-top:8px;font-size:1.02rem;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;">Journal Articles</h3>
+    <div class="pub">
+      <span class="title">QAVAN: Query-answering approach for actionable numerical relationships over Knowledge Graphs</span>
+      <span class="venue">Vargas-Rojas, F., Cabrera-Bosquet, L., &amp; Symeonidou, D. (2024). <em>Knowledge-Based Systems</em>, 284, 111252. <span class="badge">IF 7.6 · Q1</span> <a href="https://doi.org/10.1016/j.knosys.2023.111252">DOI</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">OneForestKB: A Knowledge Base for Global Forest Data Curation and Exploitation Using Geospatial Services</span>
+      <span class="venue">Vargas-Rojas, F., Armant, V., &amp; Mougenot, I. (2026, under review). <em>Semantic Web Journal</em>. <span class="badge">IF 3.0 · Q2</span> <a href="https://doi.org/10.1177/2210496826148001">DOI</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">Arquitectura para el análisis de datos agronómicos en un ambiente de Big Data</span>
+      <span class="venue">Vargas Rojas, L. F., &amp; Bucheli Guerrero, V. A. (2020). <em>Investigación e Innovación en Ingenierías</em>, 8(2), 233–250. <span class="badge">Publindex B</span> <a href="https://doi.org/10.17081/invinno.8.2.4211">DOI</a></span>
+    </div>
+
+    <h3 style="margin-top:28px;font-size:1.02rem;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;">Conference Proceedings</h3>
+    <div class="pub">
+      <span class="title">Leveraging Knowledge Graphs for Earth System Dataset Discovery</span>
+      <span class="venue">Armant, V., Vargas-Rojas, F., Agazzi, V., et al. (2025). In <em>The Semantic Web – ISWC 2024</em>, Springer. <span class="badge">Acceptance 24.1% · Rank A</span> <a href="https://doi.org/10.1007/978-3-031-77847-6_15">DOI</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">SIMONE: Semantic Representation of Model Outputs for Scientific Knowledge Graph Enrichment</span>
+      <span class="venue">Vargas-Rojas, F., Armant, V., &amp; Mougenot, I. (2025). In <em>Metadata and Semantic Research</em>, Springer. <span class="badge">Acceptance 30% · Rank B4</span> <a href="https://hal.science/hal-05422879">HAL</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">A data model to analyse heterogeneous data on used drinking water: case study of the Haute Matsiatra region, Madagascar</span>
+      <span class="venue">Razafindray, J. A., Armant, V., Fanomezantsoa, L., Vargas-Rojas, F., et al. (2025). In <em>Metadata and Semantic Research</em>, Springer. <span class="badge">Acceptance 30% · Rank B4</span> <a href="https://hal.science/hal-05519285">HAL</a> </span>
+    </div>
+
+    <h3 style="margin-top:28px;font-size:1.02rem;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;">Workshops, Posters &amp; Symposiums</h3>
+    <div class="pub">
+      <span class="title">Can Knowledge Graphs and Retrieval-Augmented Generation be combined to Explain Query/Answer Relationships Truthfully?</span>
+      <span class="venue">Armant, V., Mouakher, A., Vargas-Rojas, F., et al. (2024). DAO-XAI @ ECAI 2024. <a href="https://hal.science/hal-04874325">HAL</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">PhyQus: Automatic Unit Conversions for Wikidata Physical Quantities</span>
+      <span class="venue">Vargas-Rojas, F., Polleres, A., Cabrera-Bosquet, L., &amp; Symeonidou, D. (2023). Wikidata Workshop @ ISWC. <a href="https://ceur-ws.org/Vol-3640/paper9.pdf">PDF</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">Ontological Formalisation of Mathematical Equations for Phenomic Data Exploitation</span>
+      <span class="venue">Vargas-Rojas, F. (2021). ESWC 2021 Satellite Events, Springer. <a href="https://doi.org/10.1007/978-3-030-80418-3_30">DOI</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">Enabling data exchange between crop growth models and PHIS information system for phenomics through ICASA and AgMIP data standards</span>
+      <span class="venue">Vargas-Rojas, F., Cabrera-Bosquet, L., Martre, P., et al. (2020). <a href="https://hal.science/hal-04914965">HAL</a></span>
+    </div>
+    <div class="pub">
+      <span class="title">Ph.D. Thesis: Représentation sémantique et calcul de formules mathématiques pour l'exploitation de données phénomiques végétales</span>
+      <span class="venue">Vargas-Rojas, F. (2023). Institut Agro / University of Montpellier. <a href="https://www.theses.fr/2023AGRO0053">theses.fr</a> · <a href="https://hal.science/tel-04836055">HAL</a></span>
+    </div>
+  </div>
+</section>
+
+<section id="software">
+  <div class="wrap">
+    <h2><span class="num">04</span>Open Software</h2>
+    <p class="lead">Tools I have designed and released for research and decision support.</p>
+    <div class="software">
+      <div class="soft-card">
+        <strong>OneForestKB</strong>
+        <span>Knowledge-base tool for forest data curation and decision-making.</span>
+        <a href="https://purl.org/oneforestkb-bafog/app">purl.org/oneforestkb-bafog/app →</a>
+      </div>
+      <div class="soft-card">
+        <strong>GeoShapes</strong>
+        <span>Spatial validation rules for geospatial data.</span>
+        <a href="https://doi.org/10.23708/HINPOP">doi.org/10.23708/HINPOP →</a>
+      </div>
+      <div class="soft-card">
+        <strong>QAVAN</strong>
+        <span>Query engine for numerical relationships over knowledge graphs.</span>
+        <a href="https://github.com/felipe-vargas-rojas/qavan">github.com/felipe-vargas-rojas/qavan →</a>
+      </div>
+      <div class="soft-card">
+        <strong>Biofortification Priority Index</strong>
+        <span>Interactive dashboard to prioritise countries for seed distribution.</span>
+        <a href="https://bpi.harvestplus.org/">bpi.harvestplus.org →</a>
+      </div>
+      <div class="soft-card">
+        <strong>SABIO</strong>
+        <span>Tool for probabilistic analysis of football tournaments.</span>
+        <a href="http://www.sabiofutbol.com/">sabiofutbol.com →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2><span class="num">05</span>Technical Skills</h2>
+    <p class="lead">From triple stores and ontology engineering to machine learning and BI.</p>
+    <div class="skills-group">
+      <h4>Programming Languages</h4>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">C#</span><span class="chip">Scala</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h4>Frameworks &amp; Libraries</h4>
+      <div class="chips">
+        <span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">React</span><span class="chip">Angular</span><span class="chip">scikit-learn</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h4>Semantic Web</h4>
+      <div class="chips">
+        <span class="chip">Protégé</span><span class="chip">SPARQL</span><span class="chip">SHACL</span><span class="chip">RDF4J</span><span class="chip">Apache Jena</span><span class="chip">GeoSPARQL</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h4>Data &amp; Big Data</h4>
+      <div class="chips">
+        <span class="chip">Apache Spark</span><span class="chip">Hadoop</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h4>Visualisation &amp; BI</h4>
+      <div class="chips">
+        <span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Constraint Programming (Mozart Oz)</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h4>Languages</h4>
+      <div class="chips">
+        <span class="chip">Spanish — Native</span><span class="chip">French — C1</span><span class="chip">English — C1</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap">
+    <h2><span class="num">06</span>Teaching &amp; Service</h2>
+    <p class="lead">Lecturing at the University of Montpellier and contributing to the academic community.</p>
+    <div class="card">
+      <h3>Adjunct Lecturer — University of Montpellier (2024–Present)</h3>
+      <div class="meta">Faculty of Science · 57 hours</div>
+      <ul class="clean">
+        <li>Databases (12h) and Advanced NoSQL Databases (12h)</li>
+        <li>Software Engineering: modularity and reuse (6h)</li>
+        <li>Advanced Object-Oriented Programming (7.5h)</li>
+        <li>Professional internship tutoring (3 students)</li>
+        <li>Guest lectures</li>
+      </ul>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Program Committee Member</h3>
+        <ul class="clean">
+          <li>Wikidata Workshop @ ISWC 2025, Nara, Japan</li>
+          <li>RJCIA 2025 — Young Researchers in AI, Dijon</li>
+          <li>Extended Semantic Web Conference (ISWC) 2025</li>
+          <li>Journal of Applied Intelligence</li>
+          <li>Computational and Structural Biotechnology</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Research Communities</h3>
+        <ul class="clean">
+          <li>GDR PIC — Knowledge Sharing and Integration</li>
+          <li>SESAME — Semantic Web community, Montpellier / Occitanie</li>
+          <li>Master's internship supervision (Hybrid &amp; Explainable AI for tree-species prediction)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+
+
+  <div class="wrap">
+    <h2><span class="num">07</span>Map of Attended Conferences</h2>
+    <div class="grid-2">
+
+      <div id ="map" style = "width:912px; height:300px;"></div>
+      
+      
+    </div>
+
+    <div class="card" >
+      <div class="controls" aria-label="Map playback controls">
+      <button id="prev" type="button">← Previous</button>
+      <button id="play" class="primary" type="button">▶ Play journey</button>
+      <button id="next" type="button">Next →</button>
+      <span id="status" aria-live="polite">2022 · ESWC · Hersonissos, 🇬🇷</span>
+      </div>
+      <div class="timeline" id="timeline" aria-label="Select a conference"></div>
+    </div>
+  </div>
+  
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2><span class="num">08</span>Contact</h2>
+    <p class="lead">I welcome collaborations on knowledge graphs, geospatial data and hybrid AI for environmental science.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Get in touch</h3>
+        <p>
+          Email: <a id="contact-email" href="#">click to reveal</a> <br>
+          Location: Montpellier, France<br>
+          UMR ESPACE-DEV, IRD
+        </p>
+      </div>
+      <div class="card">
+        <h3>Academic Profiles</h3>
+        <p>
+          <a href="https://orcid.org/0000-0002-3530-7964">ORCID</a><br>
+          <a href="https://github.com/felipe-vargas-rojas">GitHub</a><br>
+          <a href="https://www.theses.fr/2023AGRO0053">Theses.fr</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="wrap">
+    <!-- <div class="links">
+      <a href="https://orcid.org/0000-0002-3530-7964">ORCID</a>
+      <a href="https://github.com/felipe-vargas-rojas">GitHub</a>
+      
+        
+       
+
+    </div> -->
+    <small>© 2026 Felipe Vargas-Rojas · Semantic Web &amp; Knowledge Graphs for Environmental Science</small>
+  </div>
+</footer>
+<script>
+  document.getElementById("contact-email").addEventListener("click", function (event) {
+    event.preventDefault();
+    const email = window.atob("ZmVsaXBlLnZhcmdhcy1yb2phc0BpcmQuZnI="); // base64 of you@example.com
+    this.href = "mailto:" + email;
+    this.textContent = email;
+  });
+</script>
+
+<!-- Map  -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const events=[
+ {name:"ESWC",year:2022,month:"May",city:"Hersonissos",country:"Greece",flag:"🇬🇷",lat:35.3082,lon:25.3720},
+ {name:"ESWC",year:2023,month:"May",city:"Hersonissos",country:"Greece",flag:"🇬🇷",lat:35.3082,lon:25.3720},
+ {name:"ISWC",year:2023,month:"November",city:"Athens",country:"Greece",flag:"🇬🇷",lat:37.9838,lon:23.7275},
+ {name:"ISWC",year:2024,month:"November",city:"Baltimore",country:"USA",flag:"🇺🇸",lat:39.2904,lon:-76.6122},
+ {name:"ECAI",year:2025,month:"October",city:"Santiago de Compostela",country:"Spain",flag:"🇪🇸",lat:42.8782,lon:-8.5448},
+ {name:"MTSR",year:2025,month:"December",city:"Thessaloniki",country:"Greece",flag:"🇬🇷",lat:40.6403,lon:22.9356},
+ {name:"ISWC",year:2026,month:"October",city:"Bari",country:"Italy",flag:"🇮🇹",lat:41.1171,lon:16.8719}
+];
+const map=L.map('map',{scrollWheelZoom:true}).setView([39,15],3);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+ maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'
+}).addTo(map);
+
+const markers=events.map((e,i)=>{
+ const icon=L.divIcon({className:'',html:'<div class="marker"><span>🎓</span></div>',iconSize:[32,32],iconAnchor:[16,30]});
+ const marker=L.marker([e.lat,e.lon],{icon,keyboard:true,title:`${e.name} ${e.year} — ${e.city}, ${e.country}`}).addTo(map);
+ marker.bindTooltip(`${e.flag} <b>${e.name} ${e.year}</b> · ${e.city}, ${e.country}`,{direction:'top',offset:[0,-25]});
+ marker.bindPopup(`<b>${e.flag} ${e.name} ${e.year}</b><br>${e.month} · ${e.city}, ${e.country}<br><small>Approximate city-centre location; venue not specified.</small>`);
+ marker.on('click',()=>select(i,false));
+ return marker;
+});
+let index=0,playing=false,timer=null;
+const $=id=>document.getElementById(id);
+function select(i,animate=true){
+ index=Math.max(0,Math.min(events.length-1,i));
+ const e=events[index];
+ $('status').textContent=`${e.year} · ${e.name} · ${e.city}, ${e.flag}`;
+ $('prev').disabled=index===0;$('next').disabled=index===events.length-1;
+ $('scrub')?.setAttribute('value',index);
+ [...$('timeline').children].forEach((b,j)=>b.setAttribute('aria-current',j===index?'true':'false'));
+ if(animate) map.flyTo([e.lat,e.lon],11,{duration:5.2,easeLinearity:0.18});
+ markers[index].openTooltip();
+}
+function stop(){playing=false;if(timer)clearTimeout(timer);timer=null;$('play').textContent='▶ Play journey'}
+function advance(){
+ if(!playing)return;
+ if(index===events.length-1){stop();return}
+ select(index+1,true);
+ timer=setTimeout(advance,8500);
+}
+events.forEach((e,i)=>{
+ const b=document.createElement('button');b.type='button';
+ b.textContent=`${e.year} · ${e.name}`;
+ b.addEventListener('click',()=>{stop();select(i,true)});
+ $('timeline').appendChild(b);
+});
+$('play').addEventListener('click',()=>{
+ if(playing){stop();return}
+ if(index===events.length-1)select(0,true);
+ playing=true;$('play').textContent='Ⅱ Pause';
+ timer=setTimeout(advance,3000);
+});
+$('prev').addEventListener('click',()=>{stop();select(index-1,true)});
+$('next').addEventListener('click',()=>{stop();select(index+1,true)});
+
+select(0,false);
+
+
+const mapContainer = document.getElementById("map");
+
+const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        console.log("display map");
+        $('play').click();          // your existing map initialization
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.2           // activate when 20% of the map is visible
+  });
+
+  observer.observe(mapContainer);
+</script>
+<!-- end map -->
+</body>
+</html>

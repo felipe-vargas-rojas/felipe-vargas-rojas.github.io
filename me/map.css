@@ -1,0 +1,144 @@
+#map {
+    height: min(64vh, 560px);
+    min-height: 340px;
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #e8eef0
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 10px 0 0
+}
+
+button {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    min-height: 38px
+}
+
+button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white
+}
+
+button:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-color: var(--focus)
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: not-allowed
+}
+
+#status {
+    font-weight: 700;
+    font-size: 13px;
+    margin-left: auto
+}
+
+.timeline {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding-top: 8px
+}
+
+.timeline button {
+    font-size: 11px;
+    padding: 6px 9px;
+    min-height: 32px
+}
+
+.timeline button[aria-current=true] {
+    background: #e5f1f4;
+    border-color: #76aebe;
+    color: #104e64
+}
+
+.marker {
+    background: #fff;
+    border: 2px solid var(--accent);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 2px 7px #0003;
+    transition: background .15s, border-color .15s
+}
+
+.marker span {
+    transform: rotate(45deg);
+    font-size: 15px
+}
+
+.leaflet-marker-icon {
+    cursor: pointer
+}
+
+.leaflet-marker-icon:focus-visible {
+    outline: none
+}
+
+.leaflet-marker-icon:focus-visible .marker {
+    background: #fff0d9;
+    border: 3px solid var(--focus);
+    box-shadow: 0 0 0 5px #e18b2840, 0 2px 7px #0003
+}
+
+.leaflet-tooltip {
+    font: 12px/1.35 system-ui, sans-serif;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    box-shadow: 0 2px 8px #0002
+}
+
+.leaflet-popup-content {
+    font: 13px/1.4 system-ui, sans-serif
+}
+
+@media(max-width:600px) {
+    main {
+        padding: 10px
+    }
+
+    #map {
+        height: 55vh;
+        min-height: 300px
+    }
+
+    .controls {
+        gap: 6px
+    }
+
+    button {
+        padding: 8px 10px
+    }
+
+    #status {
+        width: 100%;
+        margin-left: 0
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition: none !important
+    }
+}
